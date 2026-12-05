@@ -1,0 +1,50 @@
+{
+  "applets": [{
+    "lastAccessTime": "2026-12-05T23:54:09.732222Z",
+    "firstAccessTime": "2026-12-05T21:47:46.693095Z",
+    "source": {
+      "sourceType": "SPANNER",
+      "spanner": {
+        "id": "04d295bf-b4dd-490e-9c34-28904a96d87b"
+      }
+    },
+    "name": "ResguardaRD",
+    "description": "Plan de emergencia familiar ante sismos e incendios para hogares en República Dominicana."
+  }, {
+    "lastAccessTime": "2026-12-05T22:03:59.074635Z",
+    "firstAccessTime": "2026-11-24T03:19:12.606119Z",
+    "source": {
+      "sourceType": "SPANNER",
+      "spanner": {
+        "id": "73e83279-d93b-4883-aafe-cb95eb882cb9"
+      }
+    },
+    "name": "Regresa Seguro",
+    "description": "Portal escolar de objetos perdidos, hallazgos y custodia del instituto.",
+    "runtimeType": 1
+  }, {
+    "lastAccessTime": "2026-12-05T21:37:51.497861Z",
+    "firstAccessTime": "2026-11-28T21:30:43.850212Z",
+    "source": {
+      "sourceType": "SPANNER",
+      "spanner": {
+        "id": "be24b323-e9b1-41be-a148-7af069050639"
+      }
+    },
+    "name": "ResguardaRD",
+    "description": "Plan de emergencia familiar ante sismos e incendios para República Dominicana: protocolos, roles, mochila 72h, croquis interactivo, impresión y directorio 9-1-1.",
+    "runtimeType": 2
+  }, {
+    "lastAccessTime": "2026-11-29T02:53:25.902189Z",
+    "firstAccessTime": "2026-11-28T22:27:24.434093Z",
+    "source": {
+      "sourceType": "SPANNER",
+      "spanner": {
+        "id": "fd488dda-64c8-4672-a7f3-6ca271a161b4"
+      }
+    },
+    "name": "Remix ResguardaRD",
+    "description": "Plan de emergencia familiar ante sismos e incendios para República Dominicana: protocolos, roles, mochila 72h, croquis interactivo, impresión y directorio 9-1-1.",
+    "runtimeType": 2
+  }]
+}
